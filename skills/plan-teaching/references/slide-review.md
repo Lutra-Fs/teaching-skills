@@ -12,7 +12,7 @@ Read before delivering or reviewing any slide deck, after `scripts/lint_slides.p
 - No kickers or secondary labels ("From Lesson 5:", a card label repeating the card, "If you finish early"). Two labels stay: the formal-term label (section 5) and, on a separate post-core slide reached on its trigger, "Extension" (or the heading in `_teacher_profile.md`, section 2). A term the cohort has not met is still defined on the slide.
 - Sentences read as a person wrote them: keep "that" in object clauses; no stacked noun compounds, nouns used as verbs, inanimate subjects doing actions, long subject-verb gaps or paired slogans. Prefer a human subject. The mentor's own sentences and genre forms ("The app must …") stay.
 - Earlier lessons come back through the design: the same boxes lit up again on the familiar diagram.
-- The opening and closure formats differ from the previous two or three lessons, unless the notes give a learning reason.
+- The opening and closure formats differ from the previous two or three lessons, unless the blueprint gives a learning reason.
 
 ## 2. Questions leave the thinking to students
 

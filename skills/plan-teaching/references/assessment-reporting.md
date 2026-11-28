@@ -38,7 +38,7 @@ Write criteria with observable performance descriptions, drawing language from o
 - List acceptable alternative evidence or solutions.
 - Test: another teacher reaches a similar judgement from the task, rubric and work sample alone.
 
-### Feedback delivery
+## Feedback delivery
 
 Individual written comments are one mode, chosen when the task warrants them. Three others carry the same points at lower cost: whole-class verbal feedback on the patterns the work shows; coded annotations, where the codes are taught to the class before first use and suit students who can read a code without the sentence beside it; and in-the-moment feedback while circulating. The plan names the mode and what each mode asks students to do next.
 

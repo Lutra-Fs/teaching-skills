@@ -46,6 +46,10 @@ Use modelling and guidance fading when appropriate:
 
 Treat this as one possible hard-scaffold progression. Fade from error patterns, explanations and matched independent or transfer performance. Reintroduce only the missing prompt, representation or step where possible. When problem formulation, representation choice, strategy selection or justification is the target thinking, it stays with students.
 
+**Five Question Approach (FQA).** One Mathematics opening format, John Ley's: five questions from different content areas, answered in order, for five to ten minutes. Four are procedural, usually one from the previous lesson, two from earlier content areas and one preparing for an upcoming topic; the fifth is conceptual, often open-ended, and bridges into the new topic. It runs longer than the usual opening, so a version that uses it plans those minutes in the timeline's opening row, and every question stays inside content the teacher or mentor has recorded as taught.
+
+In KaTeX, a formula's fill-in line is `\underline{\hspace{1cm}}` (for example `$x \times y = \underline{\hspace{1cm}}$`); an underscore run such as `\text{___}` fails as a subscript marker (`Expected EOF, got _`).
+
 ## Differentiation
 
 Use `../scaffolding-differentiation.md` for the common support protocol. In Mathematics, vary worked-example completeness, number complexity, representation and strategic hints from the identified barrier. Extend through structure, proof, generalisation, error analysis or application rather than extra repetitive questions.
