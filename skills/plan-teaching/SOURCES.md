@@ -143,3 +143,7 @@ Use original studies for academic claims; user-supplied AI conversations are ide
 - KaTeX fill-in-the-blank line (Mathematics card): the `\text{___}` render error and its fix, found in a Markdown lesson plan. Tool limit.
 - Tutoring a student through a bug (scaffolding-differentiation): the question order from Bill's tutoring (2026-08-14). Practitioner.
 - Library path (curriculum-lock) now says where to look, since the Enterprise Computing PDFs sit one level down. The lint's checks are listed only in the script: the lint step (workflow-lesson) and SPEC invariant 17 point there. Feedback delivery (assessment-reporting) is a section beside marking guidance. slide-review's varied-format rule looks for the learning reason in the blueprint, where design reasons live.
+
+2026-12-13 (v0.9.12): memory convergence additions (Bill).
+- Feedback delivery (`assessment-reporting.md`): added timing (immediate during new learning/guided practice, delayed on consolidation/transfer) and focus (task, process, self-regulation with content-specific praise), from NSW What Works Best 2025 effective feedback guidance.
+- Local NESA working copies (`curriculum-lock.md`): stated explicitly that dated local official extracts are kept strictly as personal working copies for teaching preparation under NESA copyright conditions.

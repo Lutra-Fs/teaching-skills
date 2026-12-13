@@ -40,7 +40,9 @@ Write criteria with observable performance descriptions, drawing language from o
 
 ## Feedback delivery
 
-Individual written comments are one mode, chosen when the task warrants them. Three others carry the same points at lower cost: whole-class verbal feedback on the patterns the work shows; coded annotations, where the codes are taught to the class before first use and suit students who can read a code without the sentence beside it; and in-the-moment feedback while circulating. The plan names the mode and what each mode asks students to do next.
+- **Mode:** individual written comments are one mode, chosen when the task warrants them. Three others carry the same points at lower cost: whole-class verbal feedback on the patterns the work shows; coded annotations, where the codes are taught to the class before first use and suit students who can read a code without the sentence beside it; and in-the-moment feedback while circulating. The plan names the mode and what each mode asks students to do next.
+- **Timing:** give immediate feedback during new learning or guided practice so misconceptions are corrected while students are still working; delay feedback on consolidation or transfer tasks so students can self-check and sustain effort before receiving guidance.
+- **Focus:** pitch feedback to the level that moves the student forward — task (accuracy of the answer), process (the strategy or steps used) or self-regulation (how to check and adjust their own work) — naming the next concrete action. Praise the specific content or strategy in the work.
 
 ## Exemplars and audits of teaching artifacts
 

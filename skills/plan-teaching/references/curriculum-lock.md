@@ -48,7 +48,7 @@ Start at [NSW Curriculum](https://curriculum.nsw.edu.au/), [NESA curriculum](htt
 
 For the exact course, check: status label (`Teach in`, `New from`, `Outgoing`, `In development`); implementation advice for the target year and cohort; outcomes with exact code and wording; content with focus area and parent outcome; assessment, course specifications and HSC examination where they apply; glossary and record of changes; ACE and the school assessment policy.
 
-Read the live official page itself; a search snippet or an old page that still opens can be out of date. If a dynamic page shows only "Loading", use its official custom download or direct asset link, or ask the teacher for the official extract. Follow [NESA copyright conditions](https://www.nsw.gov.au/education-and-training/nesa/copyright).
+Read the live official page itself; a search snippet or an old page that still opens can be out of date. If a dynamic page shows only "Loading", use its official custom download or direct asset link, or ask the teacher for the official extract. Keep dated local official extracts strictly as personal working copies for teaching preparation, under [NESA copyright conditions](https://www.nsw.gov.au/education-and-training/nesa/copyright).
 
 ## The lock record
 
