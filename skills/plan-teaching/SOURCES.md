@@ -147,3 +147,6 @@ Use original studies for academic claims; user-supplied AI conversations are ide
 2026-12-13 (v0.9.12): memory convergence additions (Bill).
 - Feedback delivery (`assessment-reporting.md`): added timing (immediate during new learning/guided practice, delayed on consolidation/transfer) and focus (task, process, self-regulation with content-specific praise), from NSW What Works Best 2025 effective feedback guidance.
 - Local NESA working copies (`curriculum-lock.md`): stated explicitly that dated local official extracts are kept strictly as personal working copies for teaching preparation under NESA copyright conditions.
+
+2026-12-20 (v0.9.13): merged back a rule that existed only in the Mem (Nowledge Mem) copy of the skill, added there in late November 2026 and never committed here (Bill).
+- Hinge question distractors (`scaffolding-differentiation.md`): a hinge question needs plausible distractors, or more than one correct response, so that a guess and a misconception both show; a right answer reachable by elimination tells nothing about the thinking. 0.9.12 named the hinge question (workflow-lesson, Mathematics card) without this condition. Practitioner; the paragraph's original source was not recorded.

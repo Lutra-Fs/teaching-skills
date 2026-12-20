@@ -24,6 +24,8 @@ A whole-class worked example can scaffold without differentiating; a response-mo
 6. **Fade from evidence:** accurate explanation, fewer errors, apt strategy choice, self-correction, success in a less familiar context. Fading can run from full model to partial model to cue to self-prompt, from supplied to student-generated questions, or from a familiar to a transfer case. When performance drops, restore or redesign the support.
 7. **Record the evidence state** for the handoff: `modelled | guided | prompted | independent | transfer`. These are provenance labels, not an attainment scale.
 
+A hinge question has to stop a student reaching the right answer for the wrong reason: give it plausible distractors, or more than one correct response, so that a guess and a misconception both show. A question whose right answer can be reached by elimination tells you nothing about the thinking.
+
 **Done when** each support names its barrier, the target thinking it protects, the response that changes it, and how independent or transfer performance will be checked.
 
 Support that stays in force throughout: WHS controls, supervision, PPE and stop or check procedures; authorised assessment conditions and confirmed adjustments (changed only through their own process); curriculum, authorship, ethics, privacy and safeguarding requirements.

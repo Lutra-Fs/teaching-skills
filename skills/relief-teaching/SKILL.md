@@ -2,7 +2,7 @@
 name: relief-teaching
 description: "Relief lessons in NSW secondary schools, from either side. Cover: a casual or relief teacher taking someone else's class (reading the plan left, a class with no plan, the note left afterwards). Handover: a teacher leaving their own class for a reliever (sub plans, cover notes, a relief day pack). Use for \"I'm on a casual day at X\", \"no work was left\", \"I'm away tomorrow\" or \"write cover notes\"."
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Relief Teaching
@@ -18,6 +18,7 @@ Decide the branch first: **Cover** when the user is the one walking into someone
 - **The reliever may not teach this subject.** A Mathematics or Computing class is often covered by a teacher from another faculty, so the task must run from the page: no new explanation needed, no dependence on a login, a specialist room or a machine. If the lesson uses computers, give a paper fallback.
 - **Plain language.** No outcome codes, syllabus terms or school acronyms in what the reliever reads.
 - **The pack supplements the school's induction.** It does not replace child-protection training or the school's casual induction; say so in the pack.
+- **A behaviour is a concern to refer, not a conclusion to draw.** Record what was said or done, in what routine, and hand it to the teacher with authority over the class; a casual or pre-service teacher does not investigate a student's circumstances, and a label such as "attention-seeking" or "AI-written" stays out of the record unless the authorised person puts it there. Say what the routine required, without heat, in the moment.
 
 ## Cover: taking someone else's class
 
