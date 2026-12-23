@@ -1,6 +1,7 @@
 ---
 name: accreditation-evidence
 description: "Evidence for Proficient Teacher accreditation in NSW, read against the AITSL Teacher Standards: a running evidence log from the first teaching day, choosing 5-8 items, annotating them, coverage across the 7 Standards, the supervisor observation, and deadlines. Use for \"accreditation\", \"eTAMS\", \"annotated evidence\", \"which Standard does this show\" or \"am I on track for Proficient\"."
+license: CC-BY-NC-SA-4.0 AND MIT
 metadata:
   version: "0.1.1"
 ---

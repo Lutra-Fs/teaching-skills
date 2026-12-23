@@ -1,6 +1,7 @@
 ---
 name: relief-teaching
 description: "Relief lessons in NSW secondary schools, from either side. Cover: a casual or relief teacher taking someone else's class (reading the plan left, a class with no plan, the note left afterwards). Handover: a teacher leaving their own class for a reliever (sub plans, cover notes, a relief day pack). Use for \"I'm on a casual day at X\", \"no work was left\", \"I'm away tomorrow\" or \"write cover notes\"."
+license: CC-BY-NC-SA-4.0 AND MIT
 metadata:
   version: "0.1.2"
 ---

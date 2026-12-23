@@ -1,6 +1,7 @@
 ---
 name: lesson-retro
 description: "Reflect on a NSW secondary lesson after it is taught: how far the class got against the plan, what student work shows, what worked, what the materials got wrong, and where each finding goes (class pace, teacher profile, the next lesson, accreditation evidence). Use for \"how the lesson went\", \"lesson retro\", \"reflect on today's class\" or \"复盘\"."
+license: CC-BY-NC-SA-4.0 AND MIT
 metadata:
   version: "0.1.0"
 ---

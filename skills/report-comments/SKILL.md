@@ -1,6 +1,7 @@
 ---
 name: report-comments
 description: "Draft NSW secondary report comments from the teacher's own grades and observations, for one student or a class set, following NSW Department of Education report-comment guidance and the NESA grade scales. Use for \"write my report comments\", \"semester reports\" or \"check these comments\"."
+license: CC-BY-NC-SA-4.0 AND MIT
 metadata:
   version: "0.1.0"
 ---
