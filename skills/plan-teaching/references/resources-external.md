@@ -14,18 +14,12 @@ For a lesson taught for the first time, or when the teacher asks, go and look fo
 
 - Bring back two or three **candidates** for each kind that fits. For each: the link, what it shows, where it would sit in the lesson, and which planned segment it **replaces**. For a video add the full length and the start and end times to play; for a text add its length and reading level.
 - Search Australian and current first: NSW Department of Education and NESA resources, ABC Education, the eSafety Commissioner, the Digital Technologies Hub, and OAIC or ACSC case material. Elsewhere, weigh who published it and why.
-- A Stage 6 text from an organisation carries that organisation's interest. Build the first question on source and purpose, using the Text-Critic check below.
+- A Stage 6 text from an organisation, or an AI-generated explanation, carries its author's interest: treat it as material to evaluate, neither automatically false nor authoritative. Build the first question on source and purpose, then have students test the text against the local code or data, its assumptions and missing context, one output checked independently, and what remains uncertain; the other reading purposes (locating information, building meaning, using a text to solve a task) stay. Ask for the check again on a new text, so transfer shows.
 - Prefer material in which this class can see its own backgrounds and experiences, and whose setting the class already knows. Leave out a candidate that leans on context the class lacks and the lesson does not teach (What Works Best 2025: Classroom management and Assessment guides).
 - When nothing suitable turns up for a kind, say so and move on.
 - A chosen candidate then passes the gate below, has its facts checked and dated, and has its full time counted in the period.
 
 **Done when** each kind that fits the lesson has candidates or a stated "none found", every candidate names the segment it replaces, and the teacher has answered, or the choice is listed as an assumption in an unattended run.
-
-## Computing disciplinary literacy for AI-generated and interactive texts
-
-Computing students increasingly read AI explanations, generated code documentation, error analyses, visualisations, and other non-linear or interactive material. Extend a reading routine beyond highlighting or static annotation when the medium requires it. A Text-Critic check can ask students to identify the source and purpose, test whether the explanation fits the local code or data, inspect assumptions and missing context, verify an output with a small independent check, and record what remains uncertain. Preserve the other reading purposes when useful: locating information, building meaning, and using the text to solve a task are not replaced by criticism.
-
-Treat AI output as material to evaluate, not as automatically false or authoritative. Choose the verification step from the course task and the disciplinary risk. The routine should reveal whether students can transfer the check to a new explanation, code fragment, dataset, or interface rather than only annotate a supplied static passage.
 
 ## External resource gate
 

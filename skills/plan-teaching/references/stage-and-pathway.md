@@ -33,7 +33,7 @@ Apply these priorities inside the adopted course plan, as prompts for judgement.
 
 - Resolve Year 11/12, exact course/type, syllabus version and target term.
 - Maintain required outcomes/content, components, weightings, course specifications and school assessment schedule.
-- Track intended/taught/evidenced coverage, lessons remaining, disruptions, revision and recovery.
+- Track coverage on the course's coverage tracker (`continuity-progression.md`, Pacing and recovery).
 - Include retrieval, response construction, standards/exam familiarity and timed practice where relevant.
 - Retain differentiation, adjustments, conceptual depth and feedback; content counts as learned when students show it.
 
@@ -81,13 +81,4 @@ Read the exact course overview, assessment page, specifications and ACE rules.
 
 ## Differentiation across Stages
 
-Use a common learning goal where appropriate and vary:
-
-- access and representation;
-- scaffold/prompt level;
-- examples and context;
-- grouping and support;
-- complexity, depth and independence;
-- product mode only when it preserves the construct.
-
-Consider tiering a task when the class evidence shows a spread: one learning intention, with support, core and stretch entry points that differ in scaffolding, complexity or independence. Tiering and the four support routes are set out in `scaffolding-differentiation.md`; follow the school or university template where it fixes the format.
+The dimensions, tiering and the four support routes (Life Skills, prior-stage access, reasonable adjustment, ordinary differentiation) are set out in `scaffolding-differentiation.md`; follow the school or university template where it fixes the format.

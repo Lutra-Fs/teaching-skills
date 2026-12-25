@@ -7,4 +7,4 @@ Checked 2026-11-12.
 - NSW Department of Education, Writing report comments (updated 2026-09-29): NSWEduChat is the endorsed AI tool; other free tools are not endorsed. Used here for the anonymisation rule. <https://education.nsw.gov.au/teaching-and-learning/curriculum/reporting-to-parents/report-comments>
 - NESA Teacher Accreditation Manual A3 (current as of 2026-05-14): casual and part-time timeframes and the 160-day threshold, used for the day log. <https://www.nsw.gov.au/education-and-training/nesa/teacher-accreditation/resources/nsw-ta-manual/a3>
 - The non-specialist reliever, paper fallback and no-practical rules are design decisions from practice, not policy citations.
-- Behaviour as a concern to refer, not a conclusion to draw: a rule kept from the Mem (Nowledge Mem) copy of this skill, added there in late November 2026 and never committed here; merged back 2026-12-20 (v0.1.2). Practitioner; its original source was not recorded.
+- Behaviour as a concern to refer, not a conclusion to draw: a practitioner rule from a personal working copy of this skill, merged back 2026-12-20 (v0.1.2); its original source was not recorded.

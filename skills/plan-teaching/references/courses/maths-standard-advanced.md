@@ -28,23 +28,6 @@ Return a compact comparison: planned term/activity → source section and wordin
 cohort. Where the source leaves applicability open, record the gap as open; a
 design is a curriculum violation only where the source excludes it.
 
-## Historical 2024 syllabus example
+## Worked example
 
-The 2026-09-04 comparison used local 2024 Stage 6 Standard and Advanced syllabus
-and support DOCX files.
-These are locating examples, not a current curriculum lock.
-
-The Standard support section “Teaching advice for Algebraic relationships
-(Year 12 – Standard 2)” says students are not required to factorise or use the
-quadratic formula **when graphing quadratic relationships**, and encourages a
-table of values. Its graph-intercept advice separates reading the graph from
-finding intercepts using an equation. Contextual restrictions do not require
-formal domain/range notation. The exponential/reciprocal graphing advice notes
-that some students may benefit from understanding asymptotes without expecting
-that extension from everyone.
-
-Those scoped passages support distinguishing core expectations from enrichment.
-They do not establish a ban on enrichment, a maximum number of mentions, or a
-course-wide closed vocabulary. Verify the current adopted passages before
-applying them to a new task, and cite the matching support when explaining a
-choice of graphing method, contextual language or differentiation.
+A 2024 Standard 2 support passage, a locating example rather than a current lock, says students are not required to factorise or use the quadratic formula when graphing quadratic relationships and encourages a table of values; another notes that some students may benefit from understanding asymptotes without expecting that extension from everyone. Read such passages as scoped core and enrichment expectations, not a ban on enrichment, a mention limit or a course-wide closed vocabulary: verify the current adopted passage before applying it to a new task, and cite the matching support when explaining a choice of graphing method, contextual language or differentiation.

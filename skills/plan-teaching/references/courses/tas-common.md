@@ -37,4 +37,4 @@ Balance as the construct requires: knowledge and understanding, practical applic
 
 ## Local sample programs and tasks
 
-Sample programs, assessment tasks and tutorials the teacher keeps are listed under `Local sources` in `_teacher_profile.md` (schema and audit examples; check each path exists). Verify current syllabus and school requirements before reusing any of them.
+Sample programs, assessment tasks and tutorials the teacher keeps are listed under `Local sources` in `_teacher_profile.md` (schema and audit examples). Verify current syllabus and school requirements before reusing any of them.

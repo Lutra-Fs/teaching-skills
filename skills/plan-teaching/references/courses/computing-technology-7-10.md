@@ -13,7 +13,7 @@ Use the [current course requirements](https://curriculum.nsw.edu.au/learning-are
 ## Reading school materials
 
 - The functional requirements (purpose, use cases, test cases) and non-functional requirements dot points are worded the same in every focus area, so school materials often reuse app-development examples and skip test cases and non-functional requirements. Check those two explicitly.
-- Classroom may hold paired series under one number (a long "Lesson N" theory lesson and a short "LN" practical). Ask the teacher before treating a repeated number as a conflict.
+- Classroom may hold paired series under one number (a theory lesson and a shorter practical). Ask the teacher before treating a repeated number as a conflict.
 
 ## Continuity artefacts
 

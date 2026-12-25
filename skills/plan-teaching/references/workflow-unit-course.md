@@ -15,7 +15,7 @@ Use for creating, adapting or auditing a unit or module sequence, and for course
 ## Course pacing and recovery
 
 1. Read the adopted sequence, calendar, common assessment and project dates, and actual progress. Inspect only the horizon asked about.
-2. Keep one coverage view: required content not yet taught, taught content needing recovery, usable lessons remaining, protected assessment, practice and revision, real resource and safety dependencies, and a buffer. Content presented is not content learned.
+2. Bring the course's coverage tracker (`continuity-progression.md`, Pacing and recovery) up to date for this horizon, with its real resource and safety dependencies. Content presented is not content learned.
 3. If on track, say so and return the allocation. If off track, run the conflict steps in `continuity-progression.md` (Pacing and recovery) and return what they settle: the adjustments applied, the proposals and any shortfall.
 
 ## Deliver

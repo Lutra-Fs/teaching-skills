@@ -12,6 +12,6 @@ Save as `_teacher_profile.md` in the folder that holds your course folders. It r
 
 ## Local sources
 
-Paths to templates, sample programs and tutorials kept on this machine (check each path exists before relying on it):
+Paths to templates, sample programs, assessment tasks, tutorials and design examples kept on this machine (check each path exists before relying on them):
 
 - 

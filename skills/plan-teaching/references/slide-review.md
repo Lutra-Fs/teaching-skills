@@ -1,12 +1,12 @@
 # Slide review checklist
 
-Read before delivering or reviewing any slide deck, after `scripts/lint_slides.py` has run. Apply every heading to every slide and its speaker notes. The items come from the teacher's own corrections on real decks (Lessons 4 to 6, October and November 2026). Items marked (lint) are also checked by the script.
+Read before delivering or reviewing any slide deck, after `scripts/lint_slides.py` has run. Apply every heading to every slide and its speaker notes. The items come from a teacher's corrections on real decks. Items marked (lint) are also checked by the script.
 
 ## 1. Every word helps students now
 
 - Labels name the content for students ("We do"); design notes for the teacher go in the plan.
 - On a task or question slide, the question or task line carries the instruction; a second line restating it goes.
-- The slide holds only what the whole class needs to see now; what the student document or Classroom post already says stays there. (One deck shrank from 8 slides to 3.)
+- The slide holds only what the whole class needs to see now; what the student document or Classroom post already says stays there.
 - Reminders cover only what students must do themselves; the platform's automatic behaviour (Google Docs saving) needs none.
 - A heading is a short topic title naming the content ("Threads"), and the claim sentence sits in the body ("A web server serves many people at once"). Inside a lesson section the heading reads "Part: This slide" ("Redirects: HTTP status codes", "Redirects: Trust list mitigation"): the part name carries the section, and the heading holds one colon. The Do Now, learning intention, task and exit question slides use plain titles.
 - No kickers or secondary labels ("From Lesson 5:", a card label repeating the card, "If you finish early"). Two labels stay: the formal-term label (section 5) and, on a separate post-core slide reached on its trigger, "Extension" (or the heading in `_teacher_profile.md`, section 2). A term the cohort has not met is still defined on the slide.
@@ -26,9 +26,9 @@ Read before delivering or reviewing any slide deck, after `scripts/lint_slides.p
 ## 3. Students can do it
 
 - Reading is at the cohort's level: regulator pages, company statements and plain summaries.
-- Every concept a task or check uses was taught first, on its own slide if needed (de-identification methods needed a slide before Check 1).
+- Every concept a task or check uses was taught first, on its own slide if needed.
 - Modelling uses a different case from the one students analyse themselves.
-- Examples use apps the school allows; an app the school blocks (Discord) needs a VPN students cannot use.
+- Examples use apps the school allows; one the school blocks cannot be opened in class.
 
 ## 4. Standard practice, fewest steps
 
@@ -40,13 +40,13 @@ Read before delivering or reviewing any slide deck, after `scripts/lint_slides.p
 ## 5. The teacher can run it
 
 - Every teaching slide has notes the teacher can speak from; timings stay in the blueprint and add up to the period. (lint adds up blueprint timings)
-- Formal or legal terms sit in a small, muted label (for example "Law calls this:"); the notes explain them in plain words.
+- Formal or legal terms sit in a small, muted label; the notes explain them in plain words.
 
 ## 6. Format and accessibility
 
 - Phrases on separate lines, with few colons; the body font everywhere except code. (lint)
 - WCAG 2.2 AA: text contrast at least 4.5:1, graphics and UI 3:1; meaning carried by text or shape as well as colour; decorative glyphs `aria-hidden`.
-- Tool limits: in the Slides artifact type, click-to-reveal (`data-build-in`) works only on `position:absolute` elements, so check that every reveal is pinned and test one in Present mode.
+- Tool limits: if the slide tool supports click-to-reveal, test one reveal in present mode.
 
 ## 7. Change once, change everywhere
 

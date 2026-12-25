@@ -4,7 +4,7 @@ Read when a handoff between lessons, units, terms or teachers matters, when an a
 
 ## Pacing and recovery
 
-Start from the approved course sequence. For the affected horizon, list the remaining usable lessons, required untaught content, assessment and project deadlines, protected practice and revision, and any real buffer. Keep **untaught** separate from **taught but not yet independently evidenced**.
+Start from the approved course sequence and keep one **coverage tracker** per course, the single home of what is covered: required versus taught versus independently evidenced outcomes and content, lessons remaining and known disruptions, school assessment dates and HSC milestones, prerequisite gaps and recovery time, retrieval, interleaving, exam-style response and feedback cycles, and a consolidation or revision buffer. For the affected horizon, take from the tracker the remaining usable lessons, required untaught content, assessment and project deadlines, protected practice and revision, and any real buffer. Keep **untaught** separate from **taught but not yet independently evidenced**: coverage counts as learned when students show it.
 
 Estimate time from recent comparable class performance first, then mentor or faculty experience and established sequences; mark model-only estimates provisional. Respect supplied evidence that a topic takes two or three weeks. Unpack a broad activity into prerequisites, new learning and student actions, including reading instructions, modelling, writing, correction, feedback, transitions, logins and closure. When the work exceeds the time, change scope or sequence and keep the estimates honest.
 
@@ -40,22 +40,7 @@ Subject notes: in Mathematics keep notation and representations and bridge a cha
 
 ## Boundary record
 
-One compact record at each consequential boundary:
-
-```yaml
-continuity_contract:
-  boundary: lesson-to-lesson | module-to-module | term-to-term | teacher-to-teacher
-  owner_or_approver:
-  upstream: {required_learning, evidence_available, evidence_state, artifact_state}
-  stable_conventions:
-  downstream: {next_module_or_assessment, may_safely_assume, handoff_output_and_format, due}
-  non_negotiables:
-  teacher_may_adapt:
-  reentry:
-  status: ready | partial | blocked | unverified
-```
-
-Use `unverified` when the unit, worksheet, file schema or downstream expectation is unavailable; a creative draft can still help, labelled as a draft. Evidence states follow `scaffolding-differentiation.md` (`modelled | guided | prompted | independent | transfer`).
+Keep one compact record at each consequential boundary: the boundary (lesson to lesson, module to module, term to term, teacher to teacher); the owner or approver; the upstream learning, evidence and artifact state it rests on; the stable conventions; what the next module or assessment may safely assume, in what format and by when; the non-negotiables; what the teacher may adapt; the re-entry route; and a status of `ready`, `partial`, `blocked` or `unverified`. Use `unverified` when the unit, worksheet, file schema or downstream expectation is unavailable; a creative draft can still help, labelled as a draft. Evidence states follow `scaffolding-differentiation.md` (`modelled | guided | prompted | independent | transfer`).
 
 ## Replacing an activity or resource
 

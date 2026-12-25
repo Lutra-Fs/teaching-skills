@@ -74,4 +74,4 @@ Past and sample HSC materials show examined demand; school assessment rules come
 
 Use `assets/assessment-pack.md` and keep the modules the request needs: ownership and source lock; plan or schedule; notification or task sheet; criteria, rubric and marking guide; adjustment and access plan; moderation and records; feedback and student response; reporting and next teaching; Stage 6 formal-assessment module; evidence-to-decision record.
 
-Local design examples the teacher keeps are listed under `Local sources` in `_teacher_profile.md` (check each path exists; design examples, not policy).
+Local design examples the teacher keeps are listed under `Local sources` in `_teacher_profile.md`; design examples, not policy.

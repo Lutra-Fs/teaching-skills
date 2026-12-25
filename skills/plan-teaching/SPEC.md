@@ -34,7 +34,7 @@ Compare prior and revised outputs under the same inputs and model when behaviour
 
 16. Slides drafted before the teaching decision: the blueprint (teacher move, student action, evidence, misconception) comes first; each slide has one purpose and layout; the visual, pedagogical and content slop checks run before delivery.
 17. Mechanical defects are caught by scripts/lint_slides.py rather than by rereading; the script's first lines list its checks.
-18. Word budgets never compress meaning: task and exit questions keep full sentences, the directive verb and the information needed to answer (Bill, 2026-10-23, after iteration 2 showed telegraphic Year 11 questions under a flat 40-word cap).
+18. Word budgets never compress meaning: task and exit questions keep full sentences, the directive verb and the information needed to answer (after iteration 2 showed telegraphic Year 11 questions under a flat 40-word cap).
 
 ## Token budget
 

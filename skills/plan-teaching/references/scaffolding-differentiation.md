@@ -8,7 +8,7 @@ Read for a scaffolding, fading or differentiation decision: worked examples, pro
 |---|---|
 | Scaffolding | Temporary support, calibrated to current evidence, that lets students take part in target thinking they cannot yet do alone. A resource becomes a scaffold through how it is used and adapted. |
 | Fading | Evidence-triggered transfer of responsibility to students; support may reduce, change form or be restored. |
-| Differentiation | Varying access, process, support, complexity or response from learner evidence while the goal stays the same. |
+| Differentiation | Varying access and representation, scaffold level, examples and context, grouping and support, complexity and independence, or response mode (only when it preserves the construct) from learner evidence while the goal stays the same. |
 | Reasonable adjustment | A confirmed access measure from the school's process; it stays until that process changes it. |
 | Gradual release | An architecture (model, guide, release) that can carry scaffolding toward independence. |
 
@@ -23,8 +23,6 @@ A whole-class worked example can scaffold without differentiating; a response-mo
 5. **Set the contingency before teaching:** which response means continue, strengthen, partly model, reteach, regroup, extend or withdraw. A useful ladder, moved up or down from the response: open prompt, strategic cue, narrowed choice, partial completion, model one critical step, explicit reteach.
 6. **Fade from evidence:** accurate explanation, fewer errors, apt strategy choice, self-correction, success in a less familiar context. Fading can run from full model to partial model to cue to self-prompt, from supplied to student-generated questions, or from a familiar to a transfer case. When performance drops, restore or redesign the support.
 7. **Record the evidence state** for the handoff: `modelled | guided | prompted | independent | transfer`. These are provenance labels, not an attainment scale.
-
-A hinge question has to stop a student reaching the right answer for the wrong reason: give it plausible distractors, or more than one correct response, so that a guess and a misconception both show. A question whose right answer can be reached by elimination tells you nothing about the thinking.
 
 **Done when** each support names its barrier, the target thinking it protects, the response that changes it, and how independent or transfer performance will be checked.
 

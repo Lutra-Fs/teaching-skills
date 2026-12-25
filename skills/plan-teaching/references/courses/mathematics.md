@@ -8,7 +8,6 @@ Load this file only for Mathematics.
 - Mathematics lesson design
 - Differentiation and evidence checks
 - Stage 4–5 and Stage 6 emphasis
-- Lesson template fields
 
 ## Curriculum route
 
@@ -74,26 +73,4 @@ Use learner evidence to choose chunk size, scaffolding and Core/Path content. Pr
 
 ## Stage 6 emphasis
 
-Maintain a live tracker:
-
-- required versus taught versus evidenced outcomes/content;
-- lessons remaining and known disruptions;
-- school assessment dates and HSC milestones;
-- prerequisite gaps and recovery time;
-- retrieval, interleaving, exam-style response and feedback cycles;
-- consolidation/revision buffer.
-
-Coverage counts as learned when students show it. Balance pacing with checks, depth, feedback and targeted recovery.
-
-## Lesson template fields
-
-Use the lesson template the school or university requires, filling its own fields; the teacher lists local template paths under `Local sources` in `_teacher_profile.md`. Content for those fields:
-
-- unit position/lesson number;
-- syllabus/cohort source reference;
-- explicit concepts/skills and misconceptions;
-- QTM evidence notes outside the live run sheet;
-- outcome measurement/recording;
-- WHS, references and attached resources.
-
-APST descriptors in a worked example are targets.
+Keep the course's coverage tracker (`../continuity-progression.md`, Pacing and recovery) and balance pacing with checks, depth, feedback and targeted recovery.

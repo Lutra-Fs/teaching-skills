@@ -35,28 +35,7 @@ Use the sources in this order:
 
 ## Question-demand map
 
-```yaml
-hsc_exam_evidence:
-  exact_course:
-  syllabus_version:
-  target_cohort:
-  exam_year:
-  source_type:
-  question_or_part:
-  compatibility:
-  outcome_and_content:
-  component_or_domain:
-  command_word_and_response_mode:
-  knowledge_reasoning_and_cognitive_demand:
-  stimulus_tool_or_technology:
-  marking_evidence:
-  marker_reported_strengths_or_errors:
-  limits_of_inference:
-  teaching_or_revision_use:
-  resulting_course_unit_practice_or_feedback_decision:
-```
-
-Aggregate mapped questions by demand, not only topic or mark frequency. Distinguish knowledge recall, procedure, application, reasoning, integration, communication, practical/project process and use of stimulus or digital tools.
+Map each question or part with its outcome and content, component or domain, command word and response mode, cognitive demand, any stimulus or digital tool, the marking evidence and marker-reported strengths or errors, the limits of inference, and the teaching or revision decision it leads to; the applicability fields above travel with it. Aggregate mapped questions by demand, not only topic or mark frequency. Distinguish knowledge recall, procedure, application, reasoning, integration, communication, practical/project process and use of stimulus or digital tools.
 
 ## Course-sensitive guardrails
 

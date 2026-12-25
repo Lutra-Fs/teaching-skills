@@ -15,7 +15,7 @@ Read when the teacher wants material made from something that already exists: a 
 - Each question shows its marks and has answer space sized to the expected response: lines for prose, a grid for a table, room for working.
 - A stimulus (diagram, code, email, data table) sits on the same page as its questions and holds every detail the marking relies on.
 - Deliver two files. The student version has the questions. The teacher version adds worked answers, the point each mark is given for, accepted alternatives, banded descriptors for extended responses, and the source map.
-- For print layout, fill the school's template when one exists; otherwise hand the finished content to a document skill such as `kami`, with this default:
+- For print layout, fill the school's template when one exists; otherwise hand the finished content to a document/typesetting skill, with this default:
   - Name and date lines at the top; lettered sections with a heading each.
   - The key term of each question in bold for Stages 5 and 6 (Stage 4 text carries no bold key words: `workflow-lesson.md` section 3); the marks in brackets at the end of the question.
   - Ruled answer lines, about two per mark and more for an extended response; a ruled table where the answer is a comparison or a matrix.
