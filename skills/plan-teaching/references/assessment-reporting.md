@@ -20,36 +20,34 @@ The task must elicit the required knowledge or skill itself, beyond the topic. D
 
 ## Quality check
 
-- **Validity:** task, evidence and criteria match the target thinking and outcomes.
-- **Reliability:** instructions, marking guidance, exemplars and moderation support consistent judgement.
-- **Equity and access:** students can show the target thinking without irrelevant barriers; confirmed adjustments are available.
-- **Transparency:** students understand purpose, conditions and quality.
-- **Workload and timing:** timing supports learning, and marking and feedback are manageable.
-- **Objectivity:** criteria focus on relevant evidence.
-- **Feedback use:** students have protected time to act on feedback, and the task plans how they use it: a rewrite of the response, or a similar task that applies the same point. Where a grade would stop the reading, the feedback reaches students first and the grade after they have responded to it.
+Check the task against [NESA Assessment principles](https://curriculum.nsw.edu.au/assessment-and-reporting/assessment-principles) and record any risk and action in `assets/assessment-pack.md` §6 (Quality audit).
 
 ## Rubrics and marking guidance
 
 Write criteria with observable performance descriptions, drawing language from outcomes, content, standards, band descriptions and the task's marking guidance.
 
 - Write the top performance first.
-- Progress through depth, accuracy, complexity, control and independence; each level describes what the work shows.
+- Progress through observable depth, accuracy, complexity, control and independence rather than adjective-only ladders (such as Extensive/Thorough); each level describes what the work shows.
 - Keep criteria distinct and proportionate to the target thinking.
 - List acceptable alternative evidence or solutions.
+- For Stage 6 student notifications where the school template uses NESA's two-column marking-guidelines layout (observable criteria paired with mark ranges), design in a criteria matrix and publish in that two-column format.
 - Test: another teacher reaches a similar judgement from the task, rubric and work sample alone.
 
 ## Feedback delivery
 
-- **Mode:** individual written comments are one mode, chosen when the task warrants them. Three others carry the same points at lower cost: whole-class verbal feedback on the patterns the work shows; coded annotations, where the codes are taught to the class before first use and suit students who can read a code without the sentence beside it; and in-the-moment feedback while circulating. The plan names the mode and what each mode asks students to do next.
-- **Timing:** give immediate feedback during new learning or guided practice so misconceptions are corrected while students are still working; delay feedback on consolidation or transfer tasks so students can self-check and sustain effort before receiving guidance.
-- **Focus:** pitch feedback to the level that moves the student forward — task (accuracy of the answer), process (the strategy or steps used) or self-regulation (how to check and adjust their own work) — naming the next concrete action. Praise the specific content or strategy in the work.
+See [What Works Best 2025: Effective feedback](https://education.nsw.gov.au/about-us/education-data-and-research/what-works-best/what-works-best-2025-practical-guides) for the full guidance. Operational choices to specify in the plan:
 
-## Exemplars and audits of teaching artifacts
+- **Use:** protect class time for students to act on feedback (a rewrite or a parallel task applying the same point). Where a grade would stop reading, give feedback first and the grade after students respond.
+- **Mode:** individual written comments are one mode, chosen when the task warrants them. Three lower-cost alternatives: whole-class verbal feedback on work patterns; coded annotations (codes taught to the class before first use); and in-the-moment feedback while circulating. Name the mode and the student's next action.
+- **Timing:** give immediate feedback during new learning or guided practice; delay feedback on consolidation or transfer tasks so students self-check first.
+- **Focus:** pitch feedback to task, process or self-regulation, naming the concrete next action and praising the specific content or strategy.
 
-- **Exemplar:** start from the curriculum, task constraints, audience and criteria, and make it show the target thinking. Scaffold from naming and describing toward explaining, analysing and evaluating, with prompts fading as independence grows.
-- **Calibrate to the course before judging fit:** read the syllabus support document (key terms and its "not required" lines) beside the dot points, check the artifact's claimed cohort against it, and separate required, optional and excluded content for this task. Method and worked case: `courses/maths-standard-advanced.md`.
-- **Generated lesson, task or answer key:** recompute every value in the key (model-written keys carry plausible slips such as three-decimal money or mismatched exponents). Tag each finding as marker-deductible or a calibration note, and give one verdict: approve, request named changes, or escalate a school decision.
-- **"Is this too much?"** Classify the excess in one line each: lesson pacing (quantify the overshoot in minutes), teacher-side paper (usually harmless when it costs no class time), or coverage bought by leaving content out.
+## Exemplars
+
+- **Top-band student exemplar:** start from the curriculum, task constraints, audience and criteria, make it show the target thinking, and write in the plain disciplinary language of a capable student at that stage rather than consultant or management prose. Scaffold from naming and describing toward explaining, analysing and evaluating, with prompts fading as independence grows.
+- **Annotated calibration exemplar:** when an exemplar is built for marking moderation or anchor-response calibration rather than top-band modelling, it may keep an intentional weakness that separates performance bands, with each intended weakness stated as the explicit reason for lost marks. Correct transcription or data errors rather than keeping them as teaching points.
+
+For auditing a generated task, lesson or answer key against syllabus support and workload limits, follow `frameworks-quality.md` (Auditing teaching artifacts).
 
 ## Reporting routes
 
@@ -62,9 +60,9 @@ A reporting scale describes a Stage or course; lesson tasks get their own criter
 
 ## Stage 6 formal assessment
 
-Before drafting, capture: the exact Year 11 or 12 course and syllabus version; mandatory versus sample program elements; components and weightings; constraints on number, type and weighting, and prescribed tasks; the school schedule and task number; content already taught; notification lead time and required fields; examination, project or submitted-work specifications; moderation, mark recording, malpractice, authorship and appeals. Weightings and task rules come from this course's own documents.
+Before drafting, complete the Stage 6 verification checklist in `assets/assessment-pack.md` §9 from this course's own NESA Assessment page and the school schedule—never import requirements from a related course.
 
-For a common or summative task, verify the approved conditions and adjustments before including prompts, templates, checkpoints or teacher assistance, and record any support that supplied a criterion-relevant decision.
+For common or summative tasks, keep one task, one rubric and only approved conditions and adjustments; shared supports, in-task extension and recording criterion-relevant assistance follow `scaffolding-differentiation.md` (Assessment and differentiation).
 
 ## HSC exam evidence
 
@@ -72,6 +70,4 @@ Past and sample HSC materials show examined demand; school assessment rules come
 
 ## Assessment pack
 
-Use `assets/assessment-pack.md` and keep the modules the request needs: ownership and source lock; plan or schedule; notification or task sheet; criteria, rubric and marking guide; adjustment and access plan; moderation and records; feedback and student response; reporting and next teaching; Stage 6 formal-assessment module; evidence-to-decision record.
-
-Local design examples the teacher keeps are listed under `Local sources` in `_teacher_profile.md`; design examples, not policy.
+Use only the relevant modules of `assets/assessment-pack.md`. Local design examples the teacher keeps are listed under `Local sources` in `_teacher_profile.md` (examples, not policy).

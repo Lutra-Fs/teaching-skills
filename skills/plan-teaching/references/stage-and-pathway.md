@@ -26,18 +26,18 @@ Apply these priorities inside the adopted course plan, as prompts for judgement.
 
 - Inspect readiness for deeper reasoning, authentic/extended work, project management and increasing independence.
 - Increase independence only when evidence supports it.
-- Use applicable course performance standards for holistic end-of-Stage reporting, not as a rubric for every lesson.
+- Use applicable reporting standards for holistic end-of-Stage reporting (`assessment-reporting.md`, Reporting routes), not as a rubric for every lesson.
 - Maintain course coverage and foundations for relevant Stage 6 pathways without narrowing the curriculum to exam preparation.
 
 ### Stage 6
 
 - Resolve Year 11/12, exact course/type, syllabus version and target term.
-- Maintain required outcomes/content, components, weightings, course specifications and school assessment schedule.
+- Maintain required outcomes, assessment schedule and course specifications (`assessment-reporting.md`, Stage 6 formal assessment).
 - Track coverage on the course's coverage tracker (`continuity-progression.md`, Pacing and recovery).
 - Include retrieval, response construction, standards/exam familiarity and timed practice where relevant.
 - Retain differentiation, adjustments, conceptual depth and feedback; content counts as learned when students show it.
 
-Stage-specific language rules for slides and student text live in `workflow-lesson.md` (section 3).
+Stage-specific language rules for slides and student text live in `workflow-lesson.md` (section 4).
 
 ## Mainstream and Life Skills
 
@@ -69,15 +69,7 @@ The optional Framework HSC examination is separate from competency assessment, w
 
 ## Course type
 
-For Stage 6, distinguish Board Developed, Content Endorsed and Board Endorsed courses, and check whether this course has:
-
-- an HSC examination;
-- a submitted school-based assessment mark;
-- the same grade/performance scale;
-- the same component weightings;
-- a mandatory project or practical examination.
-
-Read the exact course overview, assessment page, specifications and ACE rules.
+For Stage 6, distinguish Board Developed, Content Endorsed and Board Endorsed courses from the exact course overview, Assessment page, specifications and ACE rules, then verify exam/mark/weighting/project requirements in `assets/assessment-pack.md` §9.
 
 ## Differentiation across Stages
 

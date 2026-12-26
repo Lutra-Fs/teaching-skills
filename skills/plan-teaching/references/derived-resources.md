@@ -17,14 +17,14 @@ Read when the teacher wants material made from something that already exists: a 
 - Deliver two files. The student version has the questions. The teacher version adds worked answers, the point each mark is given for, accepted alternatives, banded descriptors for extended responses, and the source map.
 - For print layout, fill the school's template when one exists; otherwise hand the finished content to a document/typesetting skill, with this default:
   - Name and date lines at the top; lettered sections with a heading each.
-  - The key term of each question in bold for Stages 5 and 6 (Stage 4 text carries no bold key words: `workflow-lesson.md` section 3); the marks in brackets at the end of the question.
+  - The key term of each question in bold for Stages 5 and 6 (Stage 4 text carries no bold key words: `workflow-lesson.md` section 4); the marks in brackets at the end of the question.
   - Ruled answer lines, about two per mark and more for an extended response; a ruled table where the answer is a comparison or a matrix.
   - A scenario or case in a boxed panel directly above its questions.
   - Answers start on a new page: "1 mark for …" point by point, and a levels scheme (marks band, then what a response in that band does) for an extended response.
 
 ## 3. Versions of one task
 
-Versions share one learning intention, one stimulus and one look. Change one dimension at a time, and name it in the teacher version.
+Use for formative and classwork tasks; formal summative or common tasks keep one task and one rubric (`scaffolding-differentiation.md`). Versions share one learning intention, one stimulus and one look. Change one dimension at a time, and name it in the teacher version.
 
 | Dimension | What changes | What stays |
 |---|---|---|

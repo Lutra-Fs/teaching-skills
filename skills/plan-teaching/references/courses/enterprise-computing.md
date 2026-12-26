@@ -6,7 +6,8 @@ Board Developed Stage 6 course. Use [Enterprise Computing 11–12 (2022)](https:
 
 - Year 11: Interactive Media and the User Experience; Networking Systems and Social Computing; Principles of Cybersecurity.
 - Year 12: Data Science; Data Visualisation; Intelligent Systems; Enterprise Project.
-- Check each module's indicative time live. Lock the school-based assessment components and weightings and the HSC examination page; task-count examples are examples.
+- Check each module's indicative time live, and lock the school-based assessment components, weightings and HSC examination page (task-count examples are examples).
+- NESA and the NSW Department of Education publish separate sample assessment schedules with different task structures and weightings; record in the curriculum lock which schedule (or school adaptation) the task follows.
 
 ## What good evidence looks like
 

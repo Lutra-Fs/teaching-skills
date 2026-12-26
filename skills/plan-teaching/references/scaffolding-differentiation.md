@@ -30,7 +30,7 @@ Support that stays in force throughout: WHS controls, supervision, PPE and stop 
 
 ## Hard and soft scaffolds
 
-Hard (resource) scaffolds are worked examples, completion problems, checklists, diagrams, starter code, templates and prompts. They earn their place when they target a known barrier, expose disciplinary thinking or free the teacher to respond. Soft (interactive) scaffolds are questioning, prompting, feedback, partial modelling, think-aloud and conferencing. For each hard scaffold, ask: which barrier, which decisions stay with students, what response changes it, and what later evidence shows independent use. When several resources stack (rubric, checklist, template, organiser), give each a distinct function or cut it.
+Hard (resource) scaffolds are worked examples, completion problems, checklists, diagrams, starter code, templates and prompts. They earn their place when they target a known barrier, expose disciplinary thinking or free the teacher to respond. Soft (interactive) scaffolds are questioning, prompting, feedback, partial modelling, think-aloud and conferencing. For each hard scaffold, ask: which barrier, which decisions stay with students, what response changes it, and what later evidence shows independent use. When several resources stack (rubric, checklist, template, organiser), give each a distinct function or cut it. **Productive struggle** is a design choice inside adequate instruction, access and safety support.
 
 ## By subject
 
@@ -43,8 +43,8 @@ Hard (resource) scaffolds are worked examples, completion problems, checklists, 
 ## Assessment and differentiation
 
 - **Formative work:** dynamic support is expected; record its level so the evidence reads correctly.
-- **Summative or common tasks:** use the approved conditions and adjustments only. A scaffold that supplies a criterion-relevant decision changes what the result can show; record it.
-- **Tiering:** when class evidence shows a spread, keep one learning intention with support, core and stretch entry points that differ in scaffolding, complexity or independence. Group flexibly from current evidence and name tiers by the task. To produce the versions as files, follow `derived-resources.md`. Life Skills, prior-stage access, reasonable adjustment and ordinary differentiation are four different routes; name the one that applies.
-- **Productive struggle** is a design choice inside adequate instruction, access and safety support.
+- **Tiering (formative only):** when class evidence shows a spread, keep one learning intention with support, core and stretch entry points that differ in scaffolding, complexity or independence. Group flexibly from current evidence and name tiers and supports by the task or barrier, not by deficit labels. To produce the versions as files, follow `derived-resources.md`.
+- **Summative or common tasks:** keep one task, one set of outcomes and one rubric under approved conditions and adjustments only. Build access through shared supports (glossary, data dictionary, annotated diagram, planning guide) and extension inside the same task (open dataset, deeper analysis) rather than lowered difficulty or separate formula sheets for some students. A scaffold that supplies a criterion-relevant decision changes what the result can show; record it.
+- **Four separate routes:** Life Skills, prior-stage access, reasonable adjustment and ordinary differentiation are four different routes; name the one that applies.
 
 Research basis and its limits: SOURCES.md.

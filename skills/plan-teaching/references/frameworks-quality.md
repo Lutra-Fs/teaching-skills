@@ -35,23 +35,21 @@ Use for a lesson designed from scratch and for new or substantively changed unit
 - **Supported entry:** a computing task assesses algorithm design but supplies the finished algorithm. Replace it with input and output examples or trace prompts, and confirm the support is permitted in formal assessment.
 - **Locate the defect first:** before adding a group presentation or a story "for engagement", find the actual learning defect; if explanation is missing, turn an existing response into a brief justification and recalculate time.
 
+## Auditing teaching artifacts
+
+- **Calibrate to the course before judging fit:** read the syllabus support document (key terms and its "not required" lines) beside the dot points, check the artifact's claimed cohort against it, and separate required, optional and excluded content for this task. Method and worked case: `courses/maths-standard-advanced.md`.
+- **Generated lesson, task or answer key:** recompute every value in the key (model-written keys carry plausible slips such as three-decimal money or mismatched exponents). Tag each finding as marker-deductible or a calibration note, and give one verdict: approve, request named changes, or escalate a school decision.
+- **"Is this too much?"** Classify the excess in one line each: lesson pacing (quantify the overshoot in minutes), teacher-side paper (usually harmless when it costs no class time), or coverage bought by leaving content out.
+
 ## Framework audits on request
 
-- **UbD:** desired results, then acceptable evidence, then the learning plan, mainly at unit and sequence level. A lesson inherits the alignment.
-- **WWB 2025:** high expectations, explicit teaching, effective feedback, using data, assessment, classroom management, wellbeing and collaboration are interrelated practices; select those that bear on the current problem.
-- **UDL:** anticipate barriers across engagement, representation, and action and expression; offer the options that serve the goal.
-- **QTM:** Intellectual Quality, Quality Learning Environment and Significance. Document evidence covers 14 of the 18 elements; Engagement, Social Support, Students' Self-regulation and Inclusivity need observed enactment. For formal coding, follow the official guide's full procedure.
+Consult the official guide directly rather than summarising it from memory; keep unresolved disagreements visible and note task, learners, phase and authority.
 
-When sources disagree, compare their task, learners, phase, version and authority, and keep an unresolved disagreement visible. Provenance lives in SOURCES.md.
+- **UbD** ([UbD white paper](https://files.ascd.org/staticfiles/ascd/pdf/siteASCD/publications/UbD_WhitePaper0312.pdf)): apply mainly at unit and sequence level; a lesson inherits the alignment.
+- **WWB 2025** ([What Works Best 2025 practical guides](https://education.nsw.gov.au/about-us/education-data-and-research/what-works-best/what-works-best-2025-practical-guides)): consult the specific guide that bears on the problem.
+- **UDL** ([CAST UDL Guidelines](https://udlguidelines.cast.org/)): anticipate access barriers and offer options that keep the assessed construct intact.
+- **QTM** ([QTM Assessment Practice Guide](https://education.nsw.gov.au/content/dam/main-education/about-us/strategies-and-reports/qt-assessment-practice-guide-2021.pdf)): document evidence covers 14 of the 18 elements; Engagement, Social Support, Students' Self-regulation and Inclusivity require observed enactment. Formal coding follows the official guide.
 
 ## APST
 
-Use the career stage the request names; Graduate is the default for pre-service work. Write descriptors as targets (for example `targets 3.2.1`), as placement and university templates require. Whether a descriptor was demonstrated is the supervising teacher's or accreditor's judgement from documentary and practice evidence.
-
-Map possible evidence conservatively, and keep its sources apart (plan or resource, observed teaching, student work, mentor feedback, reflection):
-
-- Standards 1–2: students, diversity, disability, content and curriculum, literacy, numeracy and ICT.
-- Standards 3–5: planning, teaching, resources, classroom environment, assessment, feedback, moderation, data and reporting.
-- Standards 6–7: professional learning, collaboration, policy, ethics and community engagement, where genuinely present.
-
-Primary source: [Australian Professional Standards for Teachers](https://www.aitsl.edu.au/docs/default-source/national-policy-framework/australian-professional-standards-for-teachers.pdf). AITSL was reviewing the Standards during 2026; recheck the current status before copying descriptors.
+Use the career stage requested (Graduate is the default for pre-service work) and look up exact descriptors in the [Australian Professional Standards for Teachers](https://www.aitsl.edu.au/docs/default-source/national-policy-framework/australian-professional-standards-for-teachers.pdf) or [aitsl.easedup.com/index.md](https://aitsl.easedup.com/index.md) (AITSL was reviewing the Standards during 2026—recheck currency before copying). Write descriptors as targets (for example `targets 3.2.1`); attainment is the supervising teacher's or accreditor's judgement from documentary and practice evidence. Map possible evidence conservatively and keep sources apart (plan/resource, observed teaching, student work, mentor feedback, reflection).

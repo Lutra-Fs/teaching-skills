@@ -43,7 +43,7 @@ Map each question or part with its outcome and content, component or domain, com
 - When NESA provides an online exam with no downloadable paper, record the official access route, familiarisation requirements, marking guidance and feedback as the source.
 - For Design and Technology Stage 6, verify and plan for both the written examination and Major Design Project/folio requirements. Written-paper history alone cannot represent the course.
 - Keep Enterprise Computing and Software Engineering specifications, tools and question demands separate.
-- Life Skills has no HSC examination. VET optional examinations follow the exact VET and RTO authority route.
+- Life Skills and VET examination rules follow `stage-and-pathway.md`.
 
 ## Translate evidence into teaching
 

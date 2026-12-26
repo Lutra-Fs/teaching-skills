@@ -67,7 +67,7 @@ Use only relevant modules. Preserve faculty common-task ownership and school pol
 - Exemplar/annotated sample plan:
 - Marker notes and edge cases:
 
-Avoid adjective-only escalation. Vary observable depth, accuracy, complexity, control and independence.
+Vary observable depth, accuracy, complexity, control and independence rather than adjectives; publish in NESA's Stage 6 two-column layout where the school template uses it (see `references/assessment-reporting.md`, Rubrics and marking guidance).
 
 ## 5. Access and adjustments
 

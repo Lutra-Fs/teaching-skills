@@ -41,7 +41,8 @@ Open a reference only when its row applies; skimming the others costs context an
 
 | Trigger | Read |
 |---|---|
-| `_course_context.md` has no valid curriculum lock, the cohort or version is new, the work needs syllabus wording the lock does not hold, or the teacher asks about currency | `references/curriculum-lock.md` |
+| Missing or stale curriculum lock, or syllabus wording/currency check | `references/curriculum-lock.md` |
+| Making, revising or reviewing slides | `references/slides.md` |
 | Unit sequencing or pacing, a handoff between lessons or units that matters, or a replaced activity | `references/continuity-progression.md` |
 | A lesson, task or unit designed from scratch, the review step of the unit or assessment workflow, or a framework audit (UbD, QTM, WWB, APST) | `references/frameworks-quality.md` |
 | A scaffolding, fading or differentiation decision | `references/scaffolding-differentiation.md` |

@@ -63,53 +63,35 @@ Make every task concrete, judgeable and tied to the evidence row of the blueprin
 
 ## 3. Slides
 
-The deck is how the teacher runs the lesson. Speaker notes hold what the teacher says and asks, expected answers, misconceptions and feedback prompts. Timings, Extension triggers, fallbacks, sources and design reasons live in the blueprint. **Done when** the deck runs from opening to closure, every teaching slide has notes, and the blueprint timings add up to the period.
-
-**Each slide has one purpose.** Choose its layout from this set (styled per `_brand/theme.md` when present): title or opening, explain, worked example, annotated diagram, comparison, student task, check for understanding, recap, closure. Cut a slide whose purpose you cannot name. Similar purposes look alike; different purposes look different.
-
-**Cognitive load (CESE guidance):**
-- **Text budget by purpose.** While the teacher talks (title, explain, recap), keep to key words, about 40 words: students who read and hear the same block at once are overloaded. Slides students read on their own while they work (a case, a task, a worked example) carry what the task needs, up to about 80 words. Code is judged by lines, about 15 at most, readable from the back.
-- The budget prompts a rethink: move detail to the student document or notes, or split the slide. Keep full sentences, the directive verb (identify, explain, justify) and the information the question depends on.
-- Headings follow `slide-review.md` section 1. Labels sit on or next to the part of the diagram they name. Every image carries information.
-- **Progressive disclosure:** one step per slide, check, then move on. Each slide shows only what has been reached.
-- **Function before name:** when two terms are easy to confuse (for example OAuth and OIDC), show what each does on the diagram students already know, one new part per click, and name them last.
-- **Recall by design:** link to earlier lessons by lighting up the same boxes again on the familiar diagram.
-- **Diagrams where they explain better than words:** when the content is how something works or changes (a process, a mechanism, how two systems behave differently), show it as a diagram revealed one step per click, not a text list.
-- **Relationships by layout:** show a relationship with position (a staggered row, a shared box) instead of a paragraph about it; render the diagram and read it as a student would before delivery.
-- Task instructions stay on screen while students work.
-- Text, code and diagrams are readable from the back of the room (body text at least 24 pt or equivalent).
-
-**Stage language** (a design synthesis from the sources in SOURCES.md, not a NESA rule):
-- *Stage 4:* name the routine and the next action; numbered steps, one action per line; define each term on first use with an example, then reuse the same word; literal questions before inference; plain, literal language. Questions use everyday verbs (Explain, Identify) in plain sentences ("Does this fix the problem? Explain why or why not."); no bold key words and no abstract verbs (Assess, Justify, Propose). Assume no programming construct (IF/ELSE, loops) and no subject term, including the one the learning intention names, until the lesson teaches it.
-- *Stage 5:* assume earlier terms only where the school sequence taught them; move from describe to explain, compare and justify, showing what each verb asks; fade sentence starters as evidence supports it; give reasons with instructions.
-- *Stage 6:* address near-adults directly and precisely, with reasons; use HSC glossary verbs exactly as NESA defines them in tasks and exit questions, with the definition shown the first time in Year 11; keep the course's syllabus terminology.
-- For flagged EAL/D or literacy needs, simplify the sentence, add a visual or word bank, and keep the concept and the assessed thinking.
-
-**Style:** use `_brand/theme.json` role names for colour, so a new palette swaps cleanly. The body font sets all text, including labels, tags, file names and captions; the `code` font is for code. Phrases sit on separate lines; use a colon only where a label introduces its content. Where the tool has a master, set the logo once; where each slide is self-contained, repeat the same small logo in the same place on every slide. Without `_brand/`, use a neutral style with a logo placeholder.
-
-**Revisions:** change a published deck or file with targeted edits to the parts that change, instead of rewriting or republishing the whole thing. Re-read the live file just before each publish, because the teacher may be editing it in the page. When fixing wording, keep the teacher's idea and move a line to the notes rather than delete it. When the teacher names a slide by position ("the research task at the start"), confirm which slide first.
+When making, revising or reviewing a slide deck, read `references/slides.md` (single source for slide layouts, cognitive-load budgets, `_brand/` styling, `scripts/lint_slides.py` and the review checklist).
 
 ## 4. Student material
 
 Lean: the task, the steps, what to submit, and where to get help. For Stage 6 that is often a few lines. Answers, model responses, source scaffolding and rationale go in teacher-only notes. When a school or Classroom template exists, fill it. Worksheets carry a key-terms box with the definitions their questions depend on (essential without devices), and each question follows the order of the slides it belongs to. Text for a Google Classroom post goes over as plain text with a note of what to bold: the Classroom editor deletes `<strong>` text with its words and strips numbered lists, so type item numbers by hand. For a standalone resource, `assets/activity-student-resource-pack.md` lists optional modules; use those the task needs.
 
+**Stage language** (slides and student text; a design synthesis from `SOURCES.md`, not a NESA rule):
+- *Stage 4:* name the routine and next action; numbered steps, one action per line; define each term on first use with an example, then reuse it; literal questions before inference; everyday verbs (Explain, Identify) in plain sentences, no bold key words and no abstract verbs (Assess, Justify, Propose). Assume no programming construct or subject term until taught.
+- *Stage 5:* assume earlier terms only where the school sequence taught them; move from describe to explain, compare and justify, showing what each verb asks; fade sentence starters from evidence; give reasons with instructions.
+- *Stage 6:* address near-adults directly and precisely with reasons; use [NESA HSC Glossary](https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary) verbs exactly as defined (showing the definition on first use in Year 11); keep the course's syllabus terminology.
+- For flagged EAL/D or literacy needs, simplify the sentence and add a visual or word bank while keeping the concept and assessed thinking.
+
 Set the register by the reader: a task plan for a colleague is concise and professional; a student instruction or lesson script uses the student-facing register.
 
 ## 5. Check before delivery
 
-1. Run `scripts/lint_slides.py <deck folder or file> --period <minutes>` on slides and student files when the tool is available; its usage and list of checks are in its first lines, so there is no need to read the rest of its source. Treat its word-count warning as a question (does this slide's purpose need the words?) and fix the rest.
+1. Run `scripts/lint_slides.py <deck folder or file> --period <minutes>` on slides and student files when available (its usage and checks are in its header). Treat its word-count warning as a question (does this slide's purpose need the words?) and fix the rest.
 2. Check the three kinds of slop the script cannot see:
    - **Visual slop:** decoration, identical card layouts on every slide, unreadable code or contrast.
    - **Pedagogical slop:** a vague learning intention, activities that produce no evidence for the blueprint, explanation with no practice or check, a concept with no stated consequence, more phases than the period holds.
    - **Content slop:** invented cases, outcome codes, statistics or technical details; examples the answer key gets wrong; terms used before they are taught. List every term the learning intention, tasks and checks depend on, and point to where each is taught (this lesson or a named earlier one); this applies to plans and worksheets without slides too, and to the Do Now.
-3. Apply every heading of `slide-review.md` to every slide and its notes. Its section 7 is the cross-file check, and it applies to plans and worksheets without slides too.
+3. For slides, apply every review heading in `references/slides.md` §2; for plans and worksheets without slides, still run its Cross-file sync check.
 4. Walk the lesson once as the teacher: distribution, help requests, transitions and one teacher's capacity. Define a useful stop point before the closure and one continuation for fast finishers, placed as section 1 step 4 sets out. A fallback goes in the blueprint, and only for a named, specific risk (a new platform, a lesson outside the room).
 
-**Done when** lint exits clean or each remaining warning has a stated reason, every slide-review heading has been applied, the files agree, and the walk-through found nothing the teacher would have to fix.
+**Done when** lint exits clean or each remaining warning has a stated reason, the applicable checks in `references/slides.md` §2 pass, the files agree, and the walk-through found nothing the teacher would have to fix.
 
 ## 6. Review-only requests
 
-Run the lint script and `slide-review.md` on any slides, then report findings, each tied to the exact slide, question or row, with the problem, why it matters and the proposed fix, ranked by impact on the lesson. Offer to apply the fixes. When auditing criteria or scope, report three things: an Extension that became a success criterion or closure target, an Extension that takes core time, and core content from the program row that the plan leaves out. A teacher-approved Extension in its place is fine. Theory taught in a familiar general context before the unit scenario is legitimate transfer: audit the bridge (does the next task apply the concept to the unit scenario?), not the context.
+Run `scripts/lint_slides.py` and `references/slides.md` §2 on any slides, and apply `frameworks-quality.md` (Auditing teaching artifacts) to generated lessons, tasks or answer keys. Report findings tied to the exact slide, question or row, with problem, impact and proposed fix, ranked by impact, and offer to apply them. When auditing criteria or scope, report three things: an Extension that became a success criterion or closure target, an Extension that takes core time, and core content from the program row that the plan leaves out. A teacher-approved Extension in its place is fine. Theory taught in a familiar general context before the unit scenario is legitimate transfer: audit the bridge (does the next task apply the concept to the unit scenario?), not the context.
 
 ## 7. Deliver
 
